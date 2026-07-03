@@ -5,7 +5,9 @@ title: me.soon.haari
 
 <font size="5em">Me. soon_haari.</font>
 
-I'm Minsun Kim(김민순), and I am a 22 yo student. Playing CTFs with [bingus](https://ctftime.org/team/154656), or when I feel like it. Currently at [OtterSec](https://osec.io/).
+I'm Minsun Kim(김민순), and I am a 22 yo student at [Cryptlab @KAIST](https://sites.google.com/view/cryptlab/home). Playing CTFs with [bingus](https://ctftime.org/team/154656), or when I feel like it.
+
+Backed up by **young (coo)**.
 
 Contact:
 - [soon@haari.me](mailto:soon@haari.me)
@@ -13,6 +15,8 @@ Contact:
 - [X(Twitter)](https://x.com/ah_p_uh)
 
 Experiences:
+- [OtterSec](https://osec.io/) Security Researcher
+	- (2026.07 ~ Present)
 - [zkSecurity](https://zksecurity.xyz/) Cryptography Internship 
 	- (2026.03 ~ 2026.05)
 - [Zellic](https://www.zellic.io/) Cryptography Internship 
@@ -23,9 +27,6 @@ Experiences:
 <br>
 
 Organized CTFs:
-- 2024 Codegate CTF
-- 2024 Blue Water CTF
-- 2026 KalmarCTF
 - [My CTF challenges](https://github.com/soon-haari/my-ctf-challenges)
 
 <pre class="profile-ascii-art" aria-hidden="true">
