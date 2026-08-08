@@ -1,7 +1,7 @@
 {%-if include.category-%}
   {%-assign posts = site.categories[include.category]-%}  
 {%-else-%}
-  {%-assign posts = site.posts-%}
+  {%-assign posts = site.posts | concat: site.data.external_posts | sort: "date" | reverse-%}
 {%-endif-%}
 
 {%-if include.limit and posts.size > include.limit-%}
@@ -14,8 +14,14 @@
   <ul>
     {%- for post in posts limit: include.limit -%}
         <li>
-          <span>{{- post.date | date: site.theme_config.date_format -}}</span>
-          <a href="{{ post.url | relative_url }}">{{ post.title | downcase }}</a>
+          <span class="post-list-row">
+            <span class="post-list-date">{{- post.date | date: site.theme_config.date_format -}}</span>
+            {%-if post.external_url-%}
+              <a class="post-list-title" href="{{ post.external_url }}" title="{{ post.title }}">{{ post.title }}</a>
+            {%-else-%}
+              <a class="post-list-title" href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title | downcase }}</a>
+            {%-endif-%}
+          </span>
         </li>
     {%- endfor -%}
     {%- if include.show_more and limit_exceeded -%}

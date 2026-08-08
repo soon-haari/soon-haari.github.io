@@ -77,6 +77,23 @@ li {
     margin: 0.4rem 0
 }
 
+.post-list-row {
+    display: flex;
+    min-width: 0;
+    gap: 0.65rem
+}
+
+.post-list-date {
+    flex: 0 0 auto
+}
+
+.post-list-title {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}
+
 *:target {
     background: yellow
 }

@@ -36,7 +36,7 @@ let songs = [
 	//25
 	["I love myself", "https://open.spotify.com/track/3ODXRUPL44f04cCacwiCLC"],
 	["And the world don't respect you, And the culture don't accept you, But you think it's all love", "https://open.spotify.com/track/7A3ETuOrieyx9KSF0sn0Zf"],
-	["I call a bitch a bitch, a ho a ho, a woman a woman", "https://open.spotify.com/track/6cfVDaIdvDtYH91RqC6Wox"],
+	["I call a bitch a bitch, a hoe a hoe, a woman a woman", "https://open.spotify.com/track/6cfVDaIdvDtYH91RqC6Wox"],
 	["You can have all my shine, I'll give you the light", "https://open.spotify.com/track/2Fw5S2gaOSZzdN5dFoC2dj"],
 	["A fool if I take it all for granted", "https://open.spotify.com/track/0NfYAsKygCYwPA2BgTZ1qg"],
 	//30
