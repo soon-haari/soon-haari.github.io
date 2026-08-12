@@ -18,6 +18,12 @@
       {% endfor %}
     {% endif %}
 
+    {% if page.module_js %}
+      {% for js_file in page.module_js %}
+        <script type="module" src="{{ site.baseurl }}/assets/js/{{ js_file }}.js"></script>
+      {% endfor %}
+    {% endif %}
+
     {% if page.money %}
       {% for js_file in page.money %}
       

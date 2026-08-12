@@ -1,0 +1,4967 @@
+[
+  {
+    "solves": [
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:17:26+09:00"
+      },
+      {
+        "solver_name": "a576b32beb68aa8c0bfff293d306fabd0bf9673d58a406a726d33caba5d184f6",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:33:58+09:00"
+      },
+      {
+        "solver_name": "2465be5f68bde20a9ee205880fced2d1443f2e28af1bd33ef60095351e455a90",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:38:05+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:47:25+09:00"
+      },
+      {
+        "solver_name": "a576b32beb68aa8c0bfff293d306fabd0bf9673d58a406a726d33caba5d184f6",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:00:50+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:26:44+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:29:24+09:00"
+      },
+      {
+        "solver_name": "2465be5f68bde20a9ee205880fced2d1443f2e28af1bd33ef60095351e455a90",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:30:51+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:31:07+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:32:42+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:37:28+09:00"
+      },
+      {
+        "solver_name": "2465be5f68bde20a9ee205880fced2d1443f2e28af1bd33ef60095351e455a90",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:02:09+09:00"
+      },
+      {
+        "solver_name": "aa4b483c315d8f6bf01fb13d3f03752c4d6540d627df5295b99602dd73649b4a",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:09:36+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:16:59+09:00"
+      },
+      {
+        "solver_name": "aa4b483c315d8f6bf01fb13d3f03752c4d6540d627df5295b99602dd73649b4a",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:31:01+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T12:37:43+09:00"
+      },
+      {
+        "solver_name": "2465be5f68bde20a9ee205880fced2d1443f2e28af1bd33ef60095351e455a90",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:38:18+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:45:18+09:00"
+      },
+      {
+        "solver_name": "2465be5f68bde20a9ee205880fced2d1443f2e28af1bd33ef60095351e455a90",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:34:57+09:00"
+      },
+      {
+        "solver_name": "2465be5f68bde20a9ee205880fced2d1443f2e28af1bd33ef60095351e455a90",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:37:01+09:00"
+      },
+      {
+        "solver_name": "a576b32beb68aa8c0bfff293d306fabd0bf9673d58a406a726d33caba5d184f6",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:01:42+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T15:31:42+09:00"
+      },
+      {
+        "solver_name": "8249cfcb0d8d9862f0a41c0fc7263902d5a9847eb541ce794723e32b20da2270",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T15:48:49+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "d541eed99211a99aeba0e1a3cf090093454bb84ad6c597b05c7d57f600227f3b",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:17:25+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:28:10+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:29:28+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:52:31+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:55:00+09:00"
+      },
+      {
+        "solver_name": "322a400d4aa2b14902274b822edba7eddb48a00fc713085335cdc07879f3154b",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:25:54+09:00"
+      },
+      {
+        "solver_name": "322a400d4aa2b14902274b822edba7eddb48a00fc713085335cdc07879f3154b",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:27:03+09:00"
+      },
+      {
+        "solver_name": "322a400d4aa2b14902274b822edba7eddb48a00fc713085335cdc07879f3154b",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:28:30+09:00"
+      },
+      {
+        "solver_name": "d541eed99211a99aeba0e1a3cf090093454bb84ad6c597b05c7d57f600227f3b",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:29:12+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:29:25+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:33:05+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:38:25+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:40:50+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:41:48+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:56:08+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:32:03+09:00"
+      },
+      {
+        "solver_name": "d541eed99211a99aeba0e1a3cf090093454bb84ad6c597b05c7d57f600227f3b",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:38:21+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:37:38+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:42:12+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T13:53:13+09:00"
+      },
+      {
+        "solver_name": "99d694e0f96f7d5e7d73b3184fd5d9456d3c2a0072af7d9abac195ab0b18c9f8",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T13:58:27+09:00"
+      },
+      {
+        "solver_name": "f191e078e7a826fbe9a959ac595b95eefc676e347b1369cda88a3862e1fa9658",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:23:12+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "d9b6678e065a7f1d44ea63776ed8e8275d18798a1d781978d936ca510b01017a",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:14:39+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:21:24+09:00"
+      },
+      {
+        "solver_name": "0ebabca7a340a2af240fc0aa710c1e3f02d18f4560a784cc55c969ea672d71e9",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:30:29+09:00"
+      },
+      {
+        "solver_name": "d9b6678e065a7f1d44ea63776ed8e8275d18798a1d781978d936ca510b01017a",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:34:45+09:00"
+      },
+      {
+        "solver_name": "d9b6678e065a7f1d44ea63776ed8e8275d18798a1d781978d936ca510b01017a",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:39:34+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:29:16+09:00"
+      },
+      {
+        "solver_name": "d9b6678e065a7f1d44ea63776ed8e8275d18798a1d781978d936ca510b01017a",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:32:05+09:00"
+      },
+      {
+        "solver_name": "0ebabca7a340a2af240fc0aa710c1e3f02d18f4560a784cc55c969ea672d71e9",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:32:08+09:00"
+      },
+      {
+        "solver_name": "d9b6678e065a7f1d44ea63776ed8e8275d18798a1d781978d936ca510b01017a",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:32:35+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:34:02+09:00"
+      },
+      {
+        "solver_name": "0ebabca7a340a2af240fc0aa710c1e3f02d18f4560a784cc55c969ea672d71e9",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:35:02+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:36:35+09:00"
+      },
+      {
+        "solver_name": "0ebabca7a340a2af240fc0aa710c1e3f02d18f4560a784cc55c969ea672d71e9",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:37:26+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:39:15+09:00"
+      },
+      {
+        "solver_name": "0ebabca7a340a2af240fc0aa710c1e3f02d18f4560a784cc55c969ea672d71e9",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:49:08+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T11:55:06+09:00"
+      },
+      {
+        "solver_name": "0ebabca7a340a2af240fc0aa710c1e3f02d18f4560a784cc55c969ea672d71e9",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:55:58+09:00"
+      },
+      {
+        "solver_name": "5040c430d15eb989d3d10a45f1bbd0bdd2eab0296e3d4e55afa04ce7b49b2969",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:54:57+09:00"
+      },
+      {
+        "solver_name": "75da92c10c19465dd7106393aec983f6f2056e1a1cb14df19068f372de896597",
+        "challenge_name": "장안읍",
+        "solved_at_kst": "2026-08-08T13:55:40+09:00"
+      },
+      {
+        "solver_name": "5040c430d15eb989d3d10a45f1bbd0bdd2eab0296e3d4e55afa04ce7b49b2969",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:57:35+09:00"
+      },
+      {
+        "solver_name": "5040c430d15eb989d3d10a45f1bbd0bdd2eab0296e3d4e55afa04ce7b49b2969",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T14:21:05+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:13:57+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:26:53+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:43:20+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:47:15+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:52:59+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:27:39+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:27:51+09:00"
+      },
+      {
+        "solver_name": "963f4cd67a34423ee67ddfcc776c11a8dbc7718b815b9b1cbfe09a0ac505fef3",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:37:55+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:40:43+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:46:02+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:46:23+09:00"
+      },
+      {
+        "solver_name": "963f4cd67a34423ee67ddfcc776c11a8dbc7718b815b9b1cbfe09a0ac505fef3",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:51:52+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:51:55+09:00"
+      },
+      {
+        "solver_name": "143b11e679cb2549a23270ee9c5f1548e573902f43caea98f2792fca0a143402",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:55:07+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:01:29+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:01:55+09:00"
+      },
+      {
+        "solver_name": "7cdf6786b45e68840b464b977386bab705ed59d3079bea4dcb499dda0e0d5e2f",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:13:30+09:00"
+      },
+      {
+        "solver_name": "143b11e679cb2549a23270ee9c5f1548e573902f43caea98f2792fca0a143402",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:36:30+09:00"
+      },
+      {
+        "solver_name": "ce4aa048f27fa355b3554e6ea1c74b29f5d06e8d7dcf9e44e3904b1cedc92749",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:40:39+09:00"
+      },
+      {
+        "solver_name": "143b11e679cb2549a23270ee9c5f1548e573902f43caea98f2792fca0a143402",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T14:29:32+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "246bf2e68ce414d12dd8e91b3ce0b4ef727feae01a6b8960b8e2f28d4a36a052",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:18:39+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:32:58+09:00"
+      },
+      {
+        "solver_name": "b7d191f3abd42a0265b9b32cb930af8034259cf3a4d0e909f7b6c2b8966fd9c5",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:36:18+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:48:09+09:00"
+      },
+      {
+        "solver_name": "246bf2e68ce414d12dd8e91b3ce0b4ef727feae01a6b8960b8e2f28d4a36a052",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:00:57+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:28:40+09:00"
+      },
+      {
+        "solver_name": "246bf2e68ce414d12dd8e91b3ce0b4ef727feae01a6b8960b8e2f28d4a36a052",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:29:00+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:30:53+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:31:38+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:33:28+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:34:07+09:00"
+      },
+      {
+        "solver_name": "246bf2e68ce414d12dd8e91b3ce0b4ef727feae01a6b8960b8e2f28d4a36a052",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:37:28+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:37:49+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:40:30+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:54:11+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:11:32+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "기장군",
+        "solved_at_kst": "2026-08-08T12:43:01+09:00"
+      },
+      {
+        "solver_name": "9c6b9472db379d56a5655a9219d4b4138027922175e9f38f8993ffc7b07f9057",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T12:49:14+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:36:40+09:00"
+      },
+      {
+        "solver_name": "c11264f896ad3f40df5c3a691be88f50a34d9faf2663f564d5dddd5312b48676",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:41:50+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:17:58+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:31:21+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:51:30+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:04:23+09:00"
+      },
+      {
+        "solver_name": "164b347853dc3957ab629b5a1cb518516e2e2f6eda944a0c6d49b917609efd9e",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:28:29+09:00"
+      },
+      {
+        "solver_name": "8c226685d7b7197ac2c71cfb34263f546615887fb44abef844345e31e8028649",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:28:54+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:31:40+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:31:56+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:36:43+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:44:46+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:49:12+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:57:16+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:22:07+09:00"
+      },
+      {
+        "solver_name": "164b347853dc3957ab629b5a1cb518516e2e2f6eda944a0c6d49b917609efd9e",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:33:53+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:34:44+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:30:59+09:00"
+      },
+      {
+        "solver_name": "164b347853dc3957ab629b5a1cb518516e2e2f6eda944a0c6d49b917609efd9e",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:35:27+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:40:23+09:00"
+      },
+      {
+        "solver_name": "387a5832dfdfa7bc8415474ebd8553d0b4b15fb69a68f38ff3aa4856688f2e9e",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:05:04+09:00"
+      },
+      {
+        "solver_name": "164b347853dc3957ab629b5a1cb518516e2e2f6eda944a0c6d49b917609efd9e",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T15:08:51+09:00"
+      },
+      {
+        "solver_name": "075f1d4cc0e8e96068d9652b8a3109bb3aa328ad7a9e6474ea1f722c133627d3",
+        "challenge_name": "해운대구",
+        "solved_at_kst": "2026-08-08T15:16:45+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "a5e4d1b35419523c0e0594853e02fa6ea40b9468205d552bb2f051659dcd589d",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:25:15+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:25:48+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:35:10+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:37:51+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:15:54+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T11:21:49+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:27:49+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:28:03+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:28:22+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:28:37+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:28:55+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:29:54+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:46:14+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:06:57+09:00"
+      },
+      {
+        "solver_name": "bc8a58ae884feba47da6d00b43e7f20b2e15a4755fde204dcfc2ec9aed85cd44",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:17:04+09:00"
+      },
+      {
+        "solver_name": "a5e4d1b35419523c0e0594853e02fa6ea40b9468205d552bb2f051659dcd589d",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:50:22+09:00"
+      },
+      {
+        "solver_name": "a5e4d1b35419523c0e0594853e02fa6ea40b9468205d552bb2f051659dcd589d",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:12:56+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:32:07+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:41:10+09:00"
+      },
+      {
+        "solver_name": "a5e4d1b35419523c0e0594853e02fa6ea40b9468205d552bb2f051659dcd589d",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T15:16:46+09:00"
+      },
+      {
+        "solver_name": "91a2ef3606cdddc67e528bae75c1c448f1d742cb523f1fbe6950ed1b7de13678",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T15:49:33+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:22:16+09:00"
+      },
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:38:55+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:40:50+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:04:17+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:25:19+09:00"
+      },
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:26:00+09:00"
+      },
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:30:42+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:31:24+09:00"
+      },
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:32:25+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T11:32:32+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:33:07+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:34:33+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:44:18+09:00"
+      },
+      {
+        "solver_name": "c84b2bf005c9589a52767257fc10cf19109b4f69c5ac72e4a6f43946c1b4cb3d",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:50:11+09:00"
+      },
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:51:32+09:00"
+      },
+      {
+        "solver_name": "c84b2bf005c9589a52767257fc10cf19109b4f69c5ac72e4a6f43946c1b4cb3d",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:03:24+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:11:24+09:00"
+      },
+      {
+        "solver_name": "b564d146bb7cb89d0d84772887071c65f9a82ae3b052827567f568c30f2f808b",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T12:51:14+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:35:32+09:00"
+      },
+      {
+        "solver_name": "2f3a2fc50229ea89193a6347bd17ef2f5f739f5fb8ca9f60ff79ec05e29045f1",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:38:54+09:00"
+      },
+      {
+        "solver_name": "6af13b734a32689b8c2b8c8c37eb27e497c37c6e6f79a30710023a78c5c10ca8",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T13:46:39+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T11:44:42+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:44:50+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:45:03+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:45:23+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:45:33+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:45:44+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:45:53+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:46:02+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:46:09+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:46:16+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:49:36+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:56:50+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:23:34+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:34:28+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:34:59+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:19:53+09:00"
+      },
+      {
+        "solver_name": "ff4d88411dbe88d0ba05b882e0e55c24909cfcfc9a88cc9934db2e223ac1ba8c",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:30:33+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:40:37+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:05:36+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:15:08+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T15:08:29+09:00"
+      },
+      {
+        "solver_name": "7a10860b351878c26d254ccfcd3a10eed8f6a4df4227d9a9be87fa22869ad052",
+        "challenge_name": "해운대구",
+        "solved_at_kst": "2026-08-08T15:17:06+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "5d2cfc52c7fc00305e05cdb4f03d99bed027773c3ae56961d82c5d81a274aeba",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:14:02+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:35:32+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:45:14+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:59:00+09:00"
+      },
+      {
+        "solver_name": "8ca0926a478730cedcd6a952db5de5113467b36e18ef70f245c22e37e054b594",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:25:20+09:00"
+      },
+      {
+        "solver_name": "5d2cfc52c7fc00305e05cdb4f03d99bed027773c3ae56961d82c5d81a274aeba",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:27:34+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:29:55+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:30:14+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:37:13+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:38:11+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:38:34+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:52:23+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:25:43+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:31:16+09:00"
+      },
+      {
+        "solver_name": "7b03bd84ebade8177c8eca964b986bc5b247323ca4821db57e5c60a5ca63c262",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:44:10+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T14:04:07+09:00"
+      },
+      {
+        "solver_name": "7b03bd84ebade8177c8eca964b986bc5b247323ca4821db57e5c60a5ca63c262",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:06:08+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:12:59+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "장안읍",
+        "solved_at_kst": "2026-08-08T14:26:38+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T14:28:44+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T14:47:24+09:00"
+      },
+      {
+        "solver_name": "42d66f03489dd10e510f2ca737fc0c741c0dbfba97b62a399d1265c9d453e52b",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:58:08+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:21:54+09:00"
+      },
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:35:30+09:00"
+      },
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:41:45+09:00"
+      },
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:22:41+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:25:01+09:00"
+      },
+      {
+        "solver_name": "8ef517988c6af5c940a763966d724c7eb6e654caf2d70179e442e5411b7930e2",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:26:18+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:26:58+09:00"
+      },
+      {
+        "solver_name": "8ef517988c6af5c940a763966d724c7eb6e654caf2d70179e442e5411b7930e2",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:27:39+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:31:09+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:35:18+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:03:24+09:00"
+      },
+      {
+        "solver_name": "8ef517988c6af5c940a763966d724c7eb6e654caf2d70179e442e5411b7930e2",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T13:12:06+09:00"
+      },
+      {
+        "solver_name": "259b0a00afbd70ea57e071b8d7860a52a6e92409b4a6284414b41218f67fc8bb",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:41:51+09:00"
+      },
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:03:19+09:00"
+      },
+      {
+        "solver_name": "259b0a00afbd70ea57e071b8d7860a52a6e92409b4a6284414b41218f67fc8bb",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:03:31+09:00"
+      },
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:15:18+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T15:06:29+09:00"
+      },
+      {
+        "solver_name": "901e5e0ca0c5ec7f48be4d2d8ca3378380339f9f16bbe1201f89eb20c61d9915",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T15:11:15+09:00"
+      },
+      {
+        "solver_name": "259b0a00afbd70ea57e071b8d7860a52a6e92409b4a6284414b41218f67fc8bb",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T15:11:27+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T15:42:56+09:00"
+      },
+      {
+        "solver_name": "a587ac5d90c79bea8b602f21b2df9792c7cac13117e6f8e1e8a52ad05d59917f",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T16:17:01+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:21:30+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:24:24+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:25:04+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:29:27+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:30:44+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:31:18+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:36:02+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:51:37+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:05:10+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:29:09+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:34:20+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:43:09+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:00:56+09:00"
+      },
+      {
+        "solver_name": "4085f2cd92a5a278a61dcc1afc8b5cd97208c70d543ddab2243fa2c671d68aeb",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:02:42+09:00"
+      },
+      {
+        "solver_name": "4085f2cd92a5a278a61dcc1afc8b5cd97208c70d543ddab2243fa2c671d68aeb",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:03:11+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:35:56+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:37:55+09:00"
+      },
+      {
+        "solver_name": "4085f2cd92a5a278a61dcc1afc8b5cd97208c70d543ddab2243fa2c671d68aeb",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:41:16+09:00"
+      },
+      {
+        "solver_name": "0030d130c611f676879dcac08c88edc425e1826a2df275e3cc751ceec7eecf42",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:13:19+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T15:10:09+09:00"
+      },
+      {
+        "solver_name": "5af90e60716d47cc52afda05b1131f69ab4ee89d7a8db44ca2b662a6e193d651",
+        "challenge_name": "해운대구",
+        "solved_at_kst": "2026-08-08T15:20:08+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:18:58+09:00"
+      },
+      {
+        "solver_name": "41a819eda4121c827608d4b1938287d68f76b1bde3c20d676520ce95840226bb",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:30:30+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:41:54+09:00"
+      },
+      {
+        "solver_name": "aeba23190403040613d3e16e2c18d34b18dd4cc8805bc91ee8d27ce5ed20418b",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:56:38+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:21:26+09:00"
+      },
+      {
+        "solver_name": "41a819eda4121c827608d4b1938287d68f76b1bde3c20d676520ce95840226bb",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:26:20+09:00"
+      },
+      {
+        "solver_name": "41a819eda4121c827608d4b1938287d68f76b1bde3c20d676520ce95840226bb",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:27:01+09:00"
+      },
+      {
+        "solver_name": "41a819eda4121c827608d4b1938287d68f76b1bde3c20d676520ce95840226bb",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:28:19+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:28:23+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:30:45+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:36:51+09:00"
+      },
+      {
+        "solver_name": "41a819eda4121c827608d4b1938287d68f76b1bde3c20d676520ce95840226bb",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:40:03+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:42:22+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T11:52:26+09:00"
+      },
+      {
+        "solver_name": "aeba23190403040613d3e16e2c18d34b18dd4cc8805bc91ee8d27ce5ed20418b",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:01:52+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:37:01+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:38:51+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:17:26+09:00"
+      },
+      {
+        "solver_name": "6e0c979f2760106037927e483f7261eb90cc33ad05300c8db6ceef85c89a81f0",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:42:31+09:00"
+      },
+      {
+        "solver_name": "aeba23190403040613d3e16e2c18d34b18dd4cc8805bc91ee8d27ce5ed20418b",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T15:18:29+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "e5e1673ae2dcff11003680f69a3e3ec2b2fa3664f87ab42b976e1f37c9d0b054",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:24:36+09:00"
+      },
+      {
+        "solver_name": "ea5d4bf0a14de1f39d9f742dd8c53fa2f946ff57e9081481255f2b14c182685f",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:25:36+09:00"
+      },
+      {
+        "solver_name": "ee642e3eb216d5f0d4759e631be35f61dcdc804f3e2f1d574b8da3c0a9f6cb4b",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:33:05+09:00"
+      },
+      {
+        "solver_name": "e5e1673ae2dcff11003680f69a3e3ec2b2fa3664f87ab42b976e1f37c9d0b054",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:43:09+09:00"
+      },
+      {
+        "solver_name": "e5e1673ae2dcff11003680f69a3e3ec2b2fa3664f87ab42b976e1f37c9d0b054",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:11:35+09:00"
+      },
+      {
+        "solver_name": "ea5d4bf0a14de1f39d9f742dd8c53fa2f946ff57e9081481255f2b14c182685f",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T11:25:54+09:00"
+      },
+      {
+        "solver_name": "ee642e3eb216d5f0d4759e631be35f61dcdc804f3e2f1d574b8da3c0a9f6cb4b",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:27:28+09:00"
+      },
+      {
+        "solver_name": "ea5d4bf0a14de1f39d9f742dd8c53fa2f946ff57e9081481255f2b14c182685f",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:27:34+09:00"
+      },
+      {
+        "solver_name": "ee642e3eb216d5f0d4759e631be35f61dcdc804f3e2f1d574b8da3c0a9f6cb4b",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:27:55+09:00"
+      },
+      {
+        "solver_name": "ee642e3eb216d5f0d4759e631be35f61dcdc804f3e2f1d574b8da3c0a9f6cb4b",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:28:16+09:00"
+      },
+      {
+        "solver_name": "ee642e3eb216d5f0d4759e631be35f61dcdc804f3e2f1d574b8da3c0a9f6cb4b",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:30:08+09:00"
+      },
+      {
+        "solver_name": "ee642e3eb216d5f0d4759e631be35f61dcdc804f3e2f1d574b8da3c0a9f6cb4b",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:31:47+09:00"
+      },
+      {
+        "solver_name": "e5e1673ae2dcff11003680f69a3e3ec2b2fa3664f87ab42b976e1f37c9d0b054",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:32:21+09:00"
+      },
+      {
+        "solver_name": "ea5d4bf0a14de1f39d9f742dd8c53fa2f946ff57e9081481255f2b14c182685f",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:34:56+09:00"
+      },
+      {
+        "solver_name": "ea5d4bf0a14de1f39d9f742dd8c53fa2f946ff57e9081481255f2b14c182685f",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:43:32+09:00"
+      },
+      {
+        "solver_name": "10bbb7ebfa3d2e7b5d8ec96410922bd90334fee6579625995273cd71be371d89",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:48:51+09:00"
+      },
+      {
+        "solver_name": "e5e1673ae2dcff11003680f69a3e3ec2b2fa3664f87ab42b976e1f37c9d0b054",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T14:22:01+09:00"
+      },
+      {
+        "solver_name": "10bbb7ebfa3d2e7b5d8ec96410922bd90334fee6579625995273cd71be371d89",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T15:49:11+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "9dbe7c66558460adf758cd7cc71f968678e7574fdbb82dd1e63fd5d054698373",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:21:44+09:00"
+      },
+      {
+        "solver_name": "9dbe7c66558460adf758cd7cc71f968678e7574fdbb82dd1e63fd5d054698373",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:22:39+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:29:06+09:00"
+      },
+      {
+        "solver_name": "9dbe7c66558460adf758cd7cc71f968678e7574fdbb82dd1e63fd5d054698373",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:52:46+09:00"
+      },
+      {
+        "solver_name": "2fc0a0120e69c1cd4cb9f5ce88e5af99ad2079bcd6f421ba6928a4be11f03c44",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:29:00+09:00"
+      },
+      {
+        "solver_name": "2fc0a0120e69c1cd4cb9f5ce88e5af99ad2079bcd6f421ba6928a4be11f03c44",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:30:36+09:00"
+      },
+      {
+        "solver_name": "2fc0a0120e69c1cd4cb9f5ce88e5af99ad2079bcd6f421ba6928a4be11f03c44",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:37:33+09:00"
+      },
+      {
+        "solver_name": "9dbe7c66558460adf758cd7cc71f968678e7574fdbb82dd1e63fd5d054698373",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:58:37+09:00"
+      },
+      {
+        "solver_name": "2fc0a0120e69c1cd4cb9f5ce88e5af99ad2079bcd6f421ba6928a4be11f03c44",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:07:26+09:00"
+      },
+      {
+        "solver_name": "9dbe7c66558460adf758cd7cc71f968678e7574fdbb82dd1e63fd5d054698373",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:10:56+09:00"
+      },
+      {
+        "solver_name": "2fc0a0120e69c1cd4cb9f5ce88e5af99ad2079bcd6f421ba6928a4be11f03c44",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T12:13:31+09:00"
+      },
+      {
+        "solver_name": "2fc0a0120e69c1cd4cb9f5ce88e5af99ad2079bcd6f421ba6928a4be11f03c44",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:39:24+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T14:16:26+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T14:24:42+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T14:30:41+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:36:50+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:38:15+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T14:40:41+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:52:42+09:00"
+      },
+      {
+        "solver_name": "819bfceca5335523eaffd8cf33b35ad5e7db5d0cf601073b9f67c496bd4c99f3",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T15:02:49+09:00"
+      },
+      {
+        "solver_name": "11299d03c3761bf486210e61e04147565319f2af10012c9de0a08310aadb1ac0",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T16:07:46+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "0fd6598d2588d551edacb72719b877812813bc252906a23617923d5203f1184a",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:20:58+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:35:12+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:56:30+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:28:27+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:30:39+09:00"
+      },
+      {
+        "solver_name": "0fd6598d2588d551edacb72719b877812813bc252906a23617923d5203f1184a",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:31:36+09:00"
+      },
+      {
+        "solver_name": "0fd6598d2588d551edacb72719b877812813bc252906a23617923d5203f1184a",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:38:01+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:51:11+09:00"
+      },
+      {
+        "solver_name": "348f46e0b6750af6667d37ad138684f9e7a6060f754532278efa04c97b54006e",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:02:48+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:06:46+09:00"
+      },
+      {
+        "solver_name": "880f08221c5abdbf2ddc14de7d1d18b825d1bdf401aa87923dda217c2be20190",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:16:50+09:00"
+      },
+      {
+        "solver_name": "348f46e0b6750af6667d37ad138684f9e7a6060f754532278efa04c97b54006e",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:19:47+09:00"
+      },
+      {
+        "solver_name": "348f46e0b6750af6667d37ad138684f9e7a6060f754532278efa04c97b54006e",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:26:04+09:00"
+      },
+      {
+        "solver_name": "1bf38d15f12c2cf935a9ce171d7f579601e8dc817de565ca72e9a0797d860612",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T13:03:50+09:00"
+      },
+      {
+        "solver_name": "880f08221c5abdbf2ddc14de7d1d18b825d1bdf401aa87923dda217c2be20190",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:16:51+09:00"
+      },
+      {
+        "solver_name": "880f08221c5abdbf2ddc14de7d1d18b825d1bdf401aa87923dda217c2be20190",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:44:33+09:00"
+      },
+      {
+        "solver_name": "880f08221c5abdbf2ddc14de7d1d18b825d1bdf401aa87923dda217c2be20190",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:33:46+09:00"
+      },
+      {
+        "solver_name": "348f46e0b6750af6667d37ad138684f9e7a6060f754532278efa04c97b54006e",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T14:36:57+09:00"
+      },
+      {
+        "solver_name": "348f46e0b6750af6667d37ad138684f9e7a6060f754532278efa04c97b54006e",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T15:11:06+09:00"
+      },
+      {
+        "solver_name": "348f46e0b6750af6667d37ad138684f9e7a6060f754532278efa04c97b54006e",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T16:17:02+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:30:53+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:38:15+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:44:17+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:58:51+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:38:33+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:41:33+09:00"
+      },
+      {
+        "solver_name": "6ac07e827f06f4f8b970251b4a6534e9473c53379f3540d832a76e5b432af29d",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:48:59+09:00"
+      },
+      {
+        "solver_name": "6ac07e827f06f4f8b970251b4a6534e9473c53379f3540d832a76e5b432af29d",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:49:06+09:00"
+      },
+      {
+        "solver_name": "6ac07e827f06f4f8b970251b4a6534e9473c53379f3540d832a76e5b432af29d",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:50:16+09:00"
+      },
+      {
+        "solver_name": "6ac07e827f06f4f8b970251b4a6534e9473c53379f3540d832a76e5b432af29d",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:53:37+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:57:35+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:19:57+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T12:37:08+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:43:25+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:00:01+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T13:14:06+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "과정동",
+        "solved_at_kst": "2026-08-08T13:30:46+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:05:05+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T14:06:49+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:25:32+09:00"
+      },
+      {
+        "solver_name": "58911ff092ac9f7e925454424b57a9d59a6290cacb017db1e77ff03cd86a0cd1",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:33:41+09:00"
+      },
+      {
+        "solver_name": "13a042941606982c261b882dfd1990d8822a6bb422c7cb03e8a9cb5ccc50eea5",
+        "challenge_name": "구서동",
+        "solved_at_kst": "2026-08-08T16:00:32+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:53:27+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:53:54+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:55:47+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:03:34+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:46:38+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:08:15+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:11:53+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:18:32+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:22:47+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:24:29+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:24:33+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:27:16+09:00"
+      },
+      {
+        "solver_name": "8efb0b24a4c9878f45e533f454b2c5ed7f9fa85904eea15d047768b83cce6f05",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T12:29:06+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:31:17+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:33:17+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:35:54+09:00"
+      },
+      {
+        "solver_name": "96a936edeffd14da8b1aaf663ddd5729b34446050aff92c5c5e573213a78c77c",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:46:21+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:33:31+09:00"
+      },
+      {
+        "solver_name": "8efb0b24a4c9878f45e533f454b2c5ed7f9fa85904eea15d047768b83cce6f05",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:44:16+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:51:51+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T14:41:14+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:36:26+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T11:02:30+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:07:14+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:08:29+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:20:32+09:00"
+      },
+      {
+        "solver_name": "17a43c50208db6b557156d28fb5f216d5e1182e7d049c61adcf1ab4cc1a5a267",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:37:19+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:57:23+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:05:55+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:07:35+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:09:59+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:13:02+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:14:01+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:24:37+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:27:33+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:30:44+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:33:36+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:36:15+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T13:43:34+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:47:09+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:48:19+09:00"
+      },
+      {
+        "solver_name": "fbca5842893c2a056e1abf30932b231586afbf12eb5a978747d01049521fad2e",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:59:36+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "6eb35292c1f97ed27e44f9b2b25ca140207e09ec5173f4313054e74798666246",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:20:33+09:00"
+      },
+      {
+        "solver_name": "6eb35292c1f97ed27e44f9b2b25ca140207e09ec5173f4313054e74798666246",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:34:17+09:00"
+      },
+      {
+        "solver_name": "60abcfdb97083b0403383d1635ea193b9c07c4cc2af6c7fdfb39752c6e771e51",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:36:02+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:57:19+09:00"
+      },
+      {
+        "solver_name": "60abcfdb97083b0403383d1635ea193b9c07c4cc2af6c7fdfb39752c6e771e51",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:10:30+09:00"
+      },
+      {
+        "solver_name": "60abcfdb97083b0403383d1635ea193b9c07c4cc2af6c7fdfb39752c6e771e51",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:25:22+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:25:59+09:00"
+      },
+      {
+        "solver_name": "85333a4de440696b7a436ba7c2fd1f8ac257738bc366601bd515e50bacc5be3c",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:26:09+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:27:39+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:28:18+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:32:26+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:33:31+09:00"
+      },
+      {
+        "solver_name": "60abcfdb97083b0403383d1635ea193b9c07c4cc2af6c7fdfb39752c6e771e51",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:48:30+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:52:06+09:00"
+      },
+      {
+        "solver_name": "492a5803f83f099ac34b7ed8520d4114cbcf24d3e8be5afb9c5129bb26b33401",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:45:50+09:00"
+      },
+      {
+        "solver_name": "6eb35292c1f97ed27e44f9b2b25ca140207e09ec5173f4313054e74798666246",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:46:24+09:00"
+      },
+      {
+        "solver_name": "60abcfdb97083b0403383d1635ea193b9c07c4cc2af6c7fdfb39752c6e771e51",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:03:38+09:00"
+      },
+      {
+        "solver_name": "6eb35292c1f97ed27e44f9b2b25ca140207e09ec5173f4313054e74798666246",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:23:51+09:00"
+      },
+      {
+        "solver_name": "6eb35292c1f97ed27e44f9b2b25ca140207e09ec5173f4313054e74798666246",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T15:44:49+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:20:06+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:40:14+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:55:22+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:09:26+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:27:04+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:31:31+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:32:30+09:00"
+      },
+      {
+        "solver_name": "e886f9ea1623d17b0b307c4c4afffb01844355799a92dd40ea884d2bf79d1c27",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:43:25+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:57:05+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:03:27+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:03:54+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:08:41+09:00"
+      },
+      {
+        "solver_name": "e886f9ea1623d17b0b307c4c4afffb01844355799a92dd40ea884d2bf79d1c27",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:12:16+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:14:59+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:20:38+09:00"
+      },
+      {
+        "solver_name": "f6e0a6270cd77874b1025c33197d3456519893b12440a8ae271b261eeb9f130f",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:55:08+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T14:38:08+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:39:04+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:42:28+09:00"
+      },
+      {
+        "solver_name": "24e40a95494a5e2757222f224fc4c9423e7fcd13231ef408c3ca5367a864f1f1",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T15:13:41+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "939f08c18a625ba53195e4df4858ca31c9b19838f963091e70693429aeb7b41e",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:19:19+09:00"
+      },
+      {
+        "solver_name": "939f08c18a625ba53195e4df4858ca31c9b19838f963091e70693429aeb7b41e",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:31:18+09:00"
+      },
+      {
+        "solver_name": "b025481674a4372214a9bb9e57b8d9003b0b55a99d4a0a53753bd0d5d57d3722",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:52:53+09:00"
+      },
+      {
+        "solver_name": "939f08c18a625ba53195e4df4858ca31c9b19838f963091e70693429aeb7b41e",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:20:15+09:00"
+      },
+      {
+        "solver_name": "b025481674a4372214a9bb9e57b8d9003b0b55a99d4a0a53753bd0d5d57d3722",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:26:27+09:00"
+      },
+      {
+        "solver_name": "939f08c18a625ba53195e4df4858ca31c9b19838f963091e70693429aeb7b41e",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:28:33+09:00"
+      },
+      {
+        "solver_name": "b025481674a4372214a9bb9e57b8d9003b0b55a99d4a0a53753bd0d5d57d3722",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:29:21+09:00"
+      },
+      {
+        "solver_name": "939f08c18a625ba53195e4df4858ca31c9b19838f963091e70693429aeb7b41e",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:32:05+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:36:07+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:41:42+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:59:37+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:22:57+09:00"
+      },
+      {
+        "solver_name": "b025481674a4372214a9bb9e57b8d9003b0b55a99d4a0a53753bd0d5d57d3722",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:38:51+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:58:45+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:02:04+09:00"
+      },
+      {
+        "solver_name": "939f08c18a625ba53195e4df4858ca31c9b19838f963091e70693429aeb7b41e",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:03:58+09:00"
+      },
+      {
+        "solver_name": "c027d950e1923282a412874642652b6118a12430be5bb9ee1f11c57c6fadd7e0",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:39:30+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:41:05+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T14:48:42+09:00"
+      },
+      {
+        "solver_name": "092a729e962c8adddc9705fbeaad945c351c3986141a8110df01753dc0378c31",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T15:14:36+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "fa601d80b2da65a9f01ffabca066ed8c85bb8acf059ad144899645b275323f7a",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:25:37+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:37:10+09:00"
+      },
+      {
+        "solver_name": "a5c0c74217ac99737a06a0644bf11bb19e5efa277f7a48d00ffc1c5a92ed57a2",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:29:57+09:00"
+      },
+      {
+        "solver_name": "2143c11a95c94d14ae68a6d63f2e1def55df0da66e74dd711c8cf078dcb7b0f1",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:32:57+09:00"
+      },
+      {
+        "solver_name": "2143c11a95c94d14ae68a6d63f2e1def55df0da66e74dd711c8cf078dcb7b0f1",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:33:36+09:00"
+      },
+      {
+        "solver_name": "a5c0c74217ac99737a06a0644bf11bb19e5efa277f7a48d00ffc1c5a92ed57a2",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:40:15+09:00"
+      },
+      {
+        "solver_name": "2143c11a95c94d14ae68a6d63f2e1def55df0da66e74dd711c8cf078dcb7b0f1",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:46:09+09:00"
+      },
+      {
+        "solver_name": "2143c11a95c94d14ae68a6d63f2e1def55df0da66e74dd711c8cf078dcb7b0f1",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:49:44+09:00"
+      },
+      {
+        "solver_name": "a5c0c74217ac99737a06a0644bf11bb19e5efa277f7a48d00ffc1c5a92ed57a2",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:55:15+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:57:14+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:03:31+09:00"
+      },
+      {
+        "solver_name": "a5c0c74217ac99737a06a0644bf11bb19e5efa277f7a48d00ffc1c5a92ed57a2",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:05:24+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:05:52+09:00"
+      },
+      {
+        "solver_name": "fa601d80b2da65a9f01ffabca066ed8c85bb8acf059ad144899645b275323f7a",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:12:24+09:00"
+      },
+      {
+        "solver_name": "fa601d80b2da65a9f01ffabca066ed8c85bb8acf059ad144899645b275323f7a",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T12:28:16+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:28:26+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:09:40+09:00"
+      },
+      {
+        "solver_name": "a5c0c74217ac99737a06a0644bf11bb19e5efa277f7a48d00ffc1c5a92ed57a2",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:39:13+09:00"
+      },
+      {
+        "solver_name": "a5c0c74217ac99737a06a0644bf11bb19e5efa277f7a48d00ffc1c5a92ed57a2",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:44:48+09:00"
+      },
+      {
+        "solver_name": "ac4102a72520e530cac14f42a056f90b82a8769b72e52f712a9d5dcedcbc626d",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T14:01:51+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:32:03+09:00"
+      },
+      {
+        "solver_name": "e1682711d01b8198c21ae0dd3a944fcc2ddfe3ddd17cd1ddb0f61df3d93c61c0",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:38:25+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:38:48+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:24:01+09:00"
+      },
+      {
+        "solver_name": "c376b2d1d1fe31e1d0214284aeb0193dc35356c884bc081a44ebb1b507695f42",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:27:05+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:27:24+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:27:36+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:28:41+09:00"
+      },
+      {
+        "solver_name": "e1682711d01b8198c21ae0dd3a944fcc2ddfe3ddd17cd1ddb0f61df3d93c61c0",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:35:44+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:41:32+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:43:36+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:58:23+09:00"
+      },
+      {
+        "solver_name": "c376b2d1d1fe31e1d0214284aeb0193dc35356c884bc081a44ebb1b507695f42",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:58:27+09:00"
+      },
+      {
+        "solver_name": "91faac1dd342807b3fa97dfab167c5006e9901fbb0f4e3917e6780f3eb1d6916",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:18:29+09:00"
+      },
+      {
+        "solver_name": "e1682711d01b8198c21ae0dd3a944fcc2ddfe3ddd17cd1ddb0f61df3d93c61c0",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:09:01+09:00"
+      },
+      {
+        "solver_name": "e1682711d01b8198c21ae0dd3a944fcc2ddfe3ddd17cd1ddb0f61df3d93c61c0",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:18:18+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T14:01:06+09:00"
+      },
+      {
+        "solver_name": "e1682711d01b8198c21ae0dd3a944fcc2ddfe3ddd17cd1ddb0f61df3d93c61c0",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:04:38+09:00"
+      },
+      {
+        "solver_name": "e1682711d01b8198c21ae0dd3a944fcc2ddfe3ddd17cd1ddb0f61df3d93c61c0",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:34:30+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "e8128edb8476a1aa8386485ec8f8dabf32fd7a1b317c8756385fa44b01f6c262",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:35:45+09:00"
+      },
+      {
+        "solver_name": "e8128edb8476a1aa8386485ec8f8dabf32fd7a1b317c8756385fa44b01f6c262",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:45:15+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:55:07+09:00"
+      },
+      {
+        "solver_name": "8f079e44751129f2857ffcd59ac9ba2c3c632e761252ec470af6f922d4a6b6db",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:56:37+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T11:06:32+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:24:45+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:26:10+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:29:35+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:50:40+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:55:44+09:00"
+      },
+      {
+        "solver_name": "e8128edb8476a1aa8386485ec8f8dabf32fd7a1b317c8756385fa44b01f6c262",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:26:11+09:00"
+      },
+      {
+        "solver_name": "e8128edb8476a1aa8386485ec8f8dabf32fd7a1b317c8756385fa44b01f6c262",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:04:45+09:00"
+      },
+      {
+        "solver_name": "5259dd8e6b7a5793d82f0af4de6aa427c2e21637ca56d24a5ee81b07e95fbbd4",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:06:53+09:00"
+      },
+      {
+        "solver_name": "8f079e44751129f2857ffcd59ac9ba2c3c632e761252ec470af6f922d4a6b6db",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:35:56+09:00"
+      },
+      {
+        "solver_name": "8f079e44751129f2857ffcd59ac9ba2c3c632e761252ec470af6f922d4a6b6db",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:45:38+09:00"
+      },
+      {
+        "solver_name": "8f079e44751129f2857ffcd59ac9ba2c3c632e761252ec470af6f922d4a6b6db",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:46:44+09:00"
+      },
+      {
+        "solver_name": "8f079e44751129f2857ffcd59ac9ba2c3c632e761252ec470af6f922d4a6b6db",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:46:16+09:00"
+      },
+      {
+        "solver_name": "8f079e44751129f2857ffcd59ac9ba2c3c632e761252ec470af6f922d4a6b6db",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T15:53:50+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:59:15+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:13:45+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:23:09+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:46:06+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:46:52+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:54:03+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T12:25:58+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:42:22+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:43:05+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T12:45:53+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T13:09:16+09:00"
+      },
+      {
+        "solver_name": "135edcb00753274f277af605191c11fa6fde98fca8e3b3c40f5e60dd65ca0e2b",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:09:30+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:10:04+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T13:15:08+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:16:58+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:36:34+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:39:44+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:44:10+09:00"
+      },
+      {
+        "solver_name": "93d2b710708b5e072e75841a78a686dfe1a51a86360ea52aae3a2d859f395066",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T14:09:37+09:00"
+      },
+      {
+        "solver_name": "2dab4118e457486b92aaa575bc5cb52b56601ea14b0a4f0a19c20d52cbaa3d14",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T15:53:35+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "bde29da3f929ad83f9a6496d96d32572bc14b22ec42955d219886ba156ca8b9a",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:49:16+09:00"
+      },
+      {
+        "solver_name": "bde29da3f929ad83f9a6496d96d32572bc14b22ec42955d219886ba156ca8b9a",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:00:36+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:03:34+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:20:07+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:30:01+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:30:17+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:31:33+09:00"
+      },
+      {
+        "solver_name": "bde29da3f929ad83f9a6496d96d32572bc14b22ec42955d219886ba156ca8b9a",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:33:10+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:44:53+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:08:39+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:36:48+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:45:14+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T13:30:23+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T13:44:30+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:58:19+09:00"
+      },
+      {
+        "solver_name": "f7eba43cc6d55fa7dfe04738fdf00109b0e4ec9437329661b27e4e8bcd6ec1ce",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T15:27:32+09:00"
+      },
+      {
+        "solver_name": "bde29da3f929ad83f9a6496d96d32572bc14b22ec42955d219886ba156ca8b9a",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T15:46:22+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:19:44+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:47:03+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:01:01+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:04:35+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:21:57+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:22:28+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T12:46:52+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:53:44+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:44:02+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:45:57+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T14:00:18+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:06:59+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T14:07:32+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "명장동",
+        "solved_at_kst": "2026-08-08T14:26:41+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T14:43:58+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T14:44:16+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T14:44:34+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T14:46:19+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T15:06:16+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:09:56+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T15:10:43+09:00"
+      },
+      {
+        "solver_name": "ea9f4ab54fd3898439c559bbde217f13ee2e4eef766dc0963b476da570f4932b",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T15:14:37+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:32:03+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:36:34+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:40:04+09:00"
+      },
+      {
+        "solver_name": "6ab39893ef9a9322320e2f52b686c06929803fea93f98338783b7999b97d8171",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:01:19+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:02:32+09:00"
+      },
+      {
+        "solver_name": "6ab39893ef9a9322320e2f52b686c06929803fea93f98338783b7999b97d8171",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:40:30+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:43:42+09:00"
+      },
+      {
+        "solver_name": "6ab39893ef9a9322320e2f52b686c06929803fea93f98338783b7999b97d8171",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:45:37+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:50:23+09:00"
+      },
+      {
+        "solver_name": "a80d1139073a1089d8aa2b578be8b3181c07ebd7025e93a5a539268f16644557",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:56:46+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:04:21+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:14:38+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:17:30+09:00"
+      },
+      {
+        "solver_name": "a80d1139073a1089d8aa2b578be8b3181c07ebd7025e93a5a539268f16644557",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:29:55+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T12:52:05+09:00"
+      },
+      {
+        "solver_name": "a80d1139073a1089d8aa2b578be8b3181c07ebd7025e93a5a539268f16644557",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:17:43+09:00"
+      },
+      {
+        "solver_name": "02607306dc650c3eeb0a75971e765e1a8aacb632e7b85a9f444dfa962d86b697",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:27:27+09:00"
+      },
+      {
+        "solver_name": "6ab39893ef9a9322320e2f52b686c06929803fea93f98338783b7999b97d8171",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T15:42:13+09:00"
+      },
+      {
+        "solver_name": "6ab39893ef9a9322320e2f52b686c06929803fea93f98338783b7999b97d8171",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T16:14:47+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:20:10+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:28:00+09:00"
+      },
+      {
+        "solver_name": "8cd4e4ca17e7496dfd1748dee6b2f960923116a18d851e4dbcf278a4f0c94a72",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:54:24+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "남천동",
+        "solved_at_kst": "2026-08-08T11:18:56+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:26:54+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:33:44+09:00"
+      },
+      {
+        "solver_name": "8cd4e4ca17e7496dfd1748dee6b2f960923116a18d851e4dbcf278a4f0c94a72",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:44:48+09:00"
+      },
+      {
+        "solver_name": "8cd4e4ca17e7496dfd1748dee6b2f960923116a18d851e4dbcf278a4f0c94a72",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:47:45+09:00"
+      },
+      {
+        "solver_name": "8cd4e4ca17e7496dfd1748dee6b2f960923116a18d851e4dbcf278a4f0c94a72",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:50:53+09:00"
+      },
+      {
+        "solver_name": "8cd4e4ca17e7496dfd1748dee6b2f960923116a18d851e4dbcf278a4f0c94a72",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:00:10+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T12:00:47+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:54:09+09:00"
+      },
+      {
+        "solver_name": "8cd4e4ca17e7496dfd1748dee6b2f960923116a18d851e4dbcf278a4f0c94a72",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T13:12:14+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T13:13:38+09:00"
+      },
+      {
+        "solver_name": "b54d2e3a37b8fe05c932315f948831c80882273d67be3a2db6d4ded2424168a0",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T14:23:41+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:27:45+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:34:02+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:35:10+09:00"
+      },
+      {
+        "solver_name": "b54d2e3a37b8fe05c932315f948831c80882273d67be3a2db6d4ded2424168a0",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:18:31+09:00"
+      },
+      {
+        "solver_name": "42072a193b629cd6225c6173dfc1842ef99566dc82e5df6f1a47d67fb2ba509d",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T15:40:39+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:15:11+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:31:17+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:32:24+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:32:37+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T12:00:41+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T12:04:00+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T12:05:48+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T12:27:48+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T12:36:04+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:57:10+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:24:03+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:29:56+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:48:07+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T15:00:20+09:00"
+      },
+      {
+        "solver_name": "4fc45068daf4d546ad3af013ab814490f9472e0703a8fc3a9900f9862c3cb07d",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T15:01:25+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T15:34:06+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T15:42:10+09:00"
+      },
+      {
+        "solver_name": "4e3de1abd2abe8d7587015fef5613771d948185b0ddd9db4dc1c68962da0c6bb",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T15:45:24+09:00"
+      },
+      {
+        "solver_name": "eefa006c9d38a91155a807fed4f31ed4e0b10db841b29992893b9af308229b8a",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T15:55:27+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T16:06:26+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:14:29+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:35:25+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:46:31+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:03:32+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:10:23+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:23:46+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:28:11+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:34:35+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:36:23+09:00"
+      },
+      {
+        "solver_name": "881bde6dea5a1a72ee6e75ded9583a7f3fd95aefc5566938ff6adc7437d380b6",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T11:45:15+09:00"
+      },
+      {
+        "solver_name": "af127ffd3b2b2415951b09b1e1de23dedf33d9ab7648492e1e5d9a546559eccb",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:26:47+09:00"
+      },
+      {
+        "solver_name": "076f116d2f960e412d02659020dca4bb2529b34ee81e79c2d5fa6b268bcb673f",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:54:41+09:00"
+      },
+      {
+        "solver_name": "af127ffd3b2b2415951b09b1e1de23dedf33d9ab7648492e1e5d9a546559eccb",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T13:34:16+09:00"
+      },
+      {
+        "solver_name": "881bde6dea5a1a72ee6e75ded9583a7f3fd95aefc5566938ff6adc7437d380b6",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:41:30+09:00"
+      },
+      {
+        "solver_name": "af127ffd3b2b2415951b09b1e1de23dedf33d9ab7648492e1e5d9a546559eccb",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T13:44:28+09:00"
+      },
+      {
+        "solver_name": "af127ffd3b2b2415951b09b1e1de23dedf33d9ab7648492e1e5d9a546559eccb",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:22:18+09:00"
+      },
+      {
+        "solver_name": "881bde6dea5a1a72ee6e75ded9583a7f3fd95aefc5566938ff6adc7437d380b6",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:36:50+09:00"
+      },
+      {
+        "solver_name": "881bde6dea5a1a72ee6e75ded9583a7f3fd95aefc5566938ff6adc7437d380b6",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:57:12+09:00"
+      },
+      {
+        "solver_name": "af127ffd3b2b2415951b09b1e1de23dedf33d9ab7648492e1e5d9a546559eccb",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:51:16+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T10:57:06+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:25:06+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:49:30+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:56:40+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:58:05+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:07:29+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T12:15:26+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:31:44+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:37:44+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:37:56+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:43:15+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T12:48:17+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T13:04:24+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "감천동",
+        "solved_at_kst": "2026-08-08T13:43:07+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:50:03+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:30:16+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:36:16+09:00"
+      },
+      {
+        "solver_name": "c1eb24c5192e1a30d461baf99f2c6bdf8a4f9df9354b5fd22845df49d56ad594",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:55:32+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:59:34+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T15:04:28+09:00"
+      },
+      {
+        "solver_name": "6f4647714de22e17f699067374c995f9acbff03f0d8d96d1510647aef16a331d",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T15:19:17+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:59:17+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:26:03+09:00"
+      },
+      {
+        "solver_name": "dd97b75f0e7f4ae56c32a3746c01ec800f873562094eec731583184d6e63002e",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:28:45+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T11:29:56+09:00"
+      },
+      {
+        "solver_name": "244b13944399f75b511ca960896b5c7791e52aa9fca010e21e164f4c6b2f5e8c",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:41:46+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:48:32+09:00"
+      },
+      {
+        "solver_name": "244b13944399f75b511ca960896b5c7791e52aa9fca010e21e164f4c6b2f5e8c",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:25:44+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:39:27+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:53:17+09:00"
+      },
+      {
+        "solver_name": "244b13944399f75b511ca960896b5c7791e52aa9fca010e21e164f4c6b2f5e8c",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:57:04+09:00"
+      },
+      {
+        "solver_name": "dd97b75f0e7f4ae56c32a3746c01ec800f873562094eec731583184d6e63002e",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T13:15:20+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:35:08+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:42:33+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:57:37+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:02:39+09:00"
+      },
+      {
+        "solver_name": "dd97b75f0e7f4ae56c32a3746c01ec800f873562094eec731583184d6e63002e",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T14:04:11+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T14:15:44+09:00"
+      },
+      {
+        "solver_name": "3f3bee3d077aa69d79366b2eabe298850cb8076154ceb25be38286605f09ecfd",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T14:46:34+09:00"
+      },
+      {
+        "solver_name": "d56bcabd59ac4d2a962272d99ec918497950a9d9fa4f2030d021f33d1e3e7121",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T14:51:06+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "4783d0cdde2803e2753b3a61340306601122f8ffc853709585c7b6a4b606e7dd",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:18:37+09:00"
+      },
+      {
+        "solver_name": "4783d0cdde2803e2753b3a61340306601122f8ffc853709585c7b6a4b606e7dd",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:33:31+09:00"
+      },
+      {
+        "solver_name": "fe617e440c99c6c43028ebc7e66625eef6e483ce079eede7d926f075dd1c5659",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:53:13+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:58:10+09:00"
+      },
+      {
+        "solver_name": "fe617e440c99c6c43028ebc7e66625eef6e483ce079eede7d926f075dd1c5659",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:20:46+09:00"
+      },
+      {
+        "solver_name": "4783d0cdde2803e2753b3a61340306601122f8ffc853709585c7b6a4b606e7dd",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:26:27+09:00"
+      },
+      {
+        "solver_name": "fe617e440c99c6c43028ebc7e66625eef6e483ce079eede7d926f075dd1c5659",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:34:40+09:00"
+      },
+      {
+        "solver_name": "fe617e440c99c6c43028ebc7e66625eef6e483ce079eede7d926f075dd1c5659",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:38:54+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:55:34+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:57:26+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:04:23+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T13:21:46+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T13:28:04+09:00"
+      },
+      {
+        "solver_name": "6ec70e178729e40959fd8f8adc342f04cfa7cc54498febe57f41c8f0be2df1ad",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:49:36+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:59:19+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:02:08+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:24:31+09:00"
+      },
+      {
+        "solver_name": "600977f5bb1cd6789eb0c0f9ff819037e7dd1be25f02a3cfc8f096de04340028",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:23:51+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:32:03+09:00"
+      },
+      {
+        "solver_name": "600977f5bb1cd6789eb0c0f9ff819037e7dd1be25f02a3cfc8f096de04340028",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:49:58+09:00"
+      },
+      {
+        "solver_name": "600977f5bb1cd6789eb0c0f9ff819037e7dd1be25f02a3cfc8f096de04340028",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T12:55:49+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:02:43+09:00"
+      },
+      {
+        "solver_name": "600977f5bb1cd6789eb0c0f9ff819037e7dd1be25f02a3cfc8f096de04340028",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T13:18:21+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T13:27:20+09:00"
+      },
+      {
+        "solver_name": "600977f5bb1cd6789eb0c0f9ff819037e7dd1be25f02a3cfc8f096de04340028",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:37:38+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:42:06+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:52:02+09:00"
+      },
+      {
+        "solver_name": "600977f5bb1cd6789eb0c0f9ff819037e7dd1be25f02a3cfc8f096de04340028",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:56:30+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:56:46+09:00"
+      },
+      {
+        "solver_name": "cf8fddabe748e02abaacc2b231cca747977a856b9394e6a8aea17cb028a62136",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:58:50+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T14:40:47+09:00"
+      },
+      {
+        "solver_name": "786d16025c7c48cf0bd9b166b0b4ac27a10c0805bb8bc38bf0308825dc7bb1c6",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T14:47:53+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:19:19+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:25:50+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:28:56+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:30:26+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:32:24+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:51:06+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:10:30+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T13:06:41+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:08:05+09:00"
+      },
+      {
+        "solver_name": "2f393179bf1530f24aaa9d78384621c04b62df1b7b065147e1909dff548284e8",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:41:29+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:55:36+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:59:31+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T14:35:18+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T15:02:28+09:00"
+      },
+      {
+        "solver_name": "360140dc74a8b01fb808f346c2bce0c20130e85f45e5794b7ce98a877e98de09",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T15:11:12+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T15:11:15+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T15:25:27+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T16:03:25+09:00"
+      },
+      {
+        "solver_name": "e994fbef5653bb5e0bdd0c36a76a754aafe24bae62dbc4a6803d0c3a9ac1242f",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T16:09:30+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:57:39+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T12:14:35+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T12:16:02+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T12:18:38+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:23:14+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:27:53+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:41:08+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:43:27+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:55:05+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:01:38+09:00"
+      },
+      {
+        "solver_name": "b8f86fd922a6c47557640ceae835595b94491bf3343a85f4f248386f6615a91f",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:06:52+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T13:08:30+09:00"
+      },
+      {
+        "solver_name": "d27675287a33be26143cde128f6c7cf4ab3239488c9428b9493f7b459761fe47",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T13:15:06+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:21:52+09:00"
+      },
+      {
+        "solver_name": "d27675287a33be26143cde128f6c7cf4ab3239488c9428b9493f7b459761fe47",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T13:28:48+09:00"
+      },
+      {
+        "solver_name": "617cab8657833976b72fa24064af6d0d736a9f39564964b6b2d1644f0f7316fc",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:43:58+09:00"
+      },
+      {
+        "solver_name": "b8f86fd922a6c47557640ceae835595b94491bf3343a85f4f248386f6615a91f",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:49:03+09:00"
+      },
+      {
+        "solver_name": "d27675287a33be26143cde128f6c7cf4ab3239488c9428b9493f7b459761fe47",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T14:13:42+09:00"
+      },
+      {
+        "solver_name": "d27675287a33be26143cde128f6c7cf4ab3239488c9428b9493f7b459761fe47",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:17:33+09:00"
+      },
+      {
+        "solver_name": "d27675287a33be26143cde128f6c7cf4ab3239488c9428b9493f7b459761fe47",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T15:16:03+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:15:19+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:18:41+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:46:40+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:03:42+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:05:56+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:25:37+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:31:00+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:32:01+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:09:10+09:00"
+      },
+      {
+        "solver_name": "94f5349daeda9bc5ab0363cbc18c336ac9717a3f09648d31498c9f03b6b1d4df",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:13:17+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:19:37+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:27:35+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:42:48+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T15:24:57+09:00"
+      },
+      {
+        "solver_name": "747cfb96816e54b3d4f9e44e6c4eae596de1cad2b2b6fdb3c1e2ffc843279223",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T15:45:35+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:36:44+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:18:59+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:47:36+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T12:13:14+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T12:17:36+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:31:45+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:34:50+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:36:48+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:45:44+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T13:30:23+09:00"
+      },
+      {
+        "solver_name": "43a1f9d4b2b61b0f6f3aa9d823c98821831d494dcf744e1ba48769dd7492ad82",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:38:30+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:51:17+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:59:18+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T14:20:36+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:34:01+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:34:35+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T15:04:59+09:00"
+      },
+      {
+        "solver_name": "e2c4201e744a1e8ee6f4c5eb8a13d026fd5d3e5cfdf9f28422eaff6488085474",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:08:39+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "26f6b8b0414dd641bad095b91f0db256f88120e7667c47366501feca3c508541",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:09:32+09:00"
+      },
+      {
+        "solver_name": "26f6b8b0414dd641bad095b91f0db256f88120e7667c47366501feca3c508541",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:09:34+09:00"
+      },
+      {
+        "solver_name": "0cb8f3849ed5d13c56dd02528d0914b9cae37c1c3812f68917f27570a5215171",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:47:02+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T11:56:47+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:12:27+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:54:11+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:54:27+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T13:26:02+09:00"
+      },
+      {
+        "solver_name": "21c2d8cf66100c5b7195cd886275f53bdb474aff62bf822ac2157150e717c579",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T13:29:01+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T13:30:15+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T13:37:19+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T13:44:51+09:00"
+      },
+      {
+        "solver_name": "26f6b8b0414dd641bad095b91f0db256f88120e7667c47366501feca3c508541",
+        "challenge_name": "구서동",
+        "solved_at_kst": "2026-08-08T13:51:49+09:00"
+      },
+      {
+        "solver_name": "0cb8f3849ed5d13c56dd02528d0914b9cae37c1c3812f68917f27570a5215171",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T14:18:21+09:00"
+      },
+      {
+        "solver_name": "26f6b8b0414dd641bad095b91f0db256f88120e7667c47366501feca3c508541",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T14:19:23+09:00"
+      },
+      {
+        "solver_name": "26f6b8b0414dd641bad095b91f0db256f88120e7667c47366501feca3c508541",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T14:33:14+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:51:28+09:00"
+      },
+      {
+        "solver_name": "b1584a7a4442021ba2fa59562a767c23333dc6e0c859ea4dd7711e95f0788e5a",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:54:24+09:00"
+      },
+      {
+        "solver_name": "26f6b8b0414dd641bad095b91f0db256f88120e7667c47366501feca3c508541",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:31:59+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "5e380c7e4910735d487adc1a6d907b7ae66e01b9fbbb92fef644850e9e82d77c",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T11:22:52+09:00"
+      },
+      {
+        "solver_name": "6067352d6e0ca8bf76fa62c98d55b564c86d42a30481eddfb88494cb70a8b7cc",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:23:52+09:00"
+      },
+      {
+        "solver_name": "6067352d6e0ca8bf76fa62c98d55b564c86d42a30481eddfb88494cb70a8b7cc",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T11:45:26+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T11:47:28+09:00"
+      },
+      {
+        "solver_name": "6067352d6e0ca8bf76fa62c98d55b564c86d42a30481eddfb88494cb70a8b7cc",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:20:03+09:00"
+      },
+      {
+        "solver_name": "6067352d6e0ca8bf76fa62c98d55b564c86d42a30481eddfb88494cb70a8b7cc",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:36:23+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T13:19:28+09:00"
+      },
+      {
+        "solver_name": "6067352d6e0ca8bf76fa62c98d55b564c86d42a30481eddfb88494cb70a8b7cc",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T13:51:19+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:54:31+09:00"
+      },
+      {
+        "solver_name": "773c8da6fcd4a64dab83d0394221973b2756df06be91befc26b77052ed61d1ec",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:58:28+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T14:03:05+09:00"
+      },
+      {
+        "solver_name": "5e380c7e4910735d487adc1a6d907b7ae66e01b9fbbb92fef644850e9e82d77c",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:06:39+09:00"
+      },
+      {
+        "solver_name": "6067352d6e0ca8bf76fa62c98d55b564c86d42a30481eddfb88494cb70a8b7cc",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T14:20:23+09:00"
+      },
+      {
+        "solver_name": "5e380c7e4910735d487adc1a6d907b7ae66e01b9fbbb92fef644850e9e82d77c",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:23:50+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T15:00:03+09:00"
+      },
+      {
+        "solver_name": "773c8da6fcd4a64dab83d0394221973b2756df06be91befc26b77052ed61d1ec",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T15:03:26+09:00"
+      },
+      {
+        "solver_name": "5e380c7e4910735d487adc1a6d907b7ae66e01b9fbbb92fef644850e9e82d77c",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T15:04:40+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T15:16:31+09:00"
+      },
+      {
+        "solver_name": "d58fd2b532cfcadabafae6d6151dd6148c10535eb7443f9918b406d554d2b929",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T15:49:31+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "d2869c7dc62af06d827259a3d97a8c4e82c353a5077072474dc99e534dd0306b",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:04:16+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T11:18:01+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:23:51+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T11:40:17+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T11:41:00+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:41:39+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:49:51+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T11:53:41+09:00"
+      },
+      {
+        "solver_name": "948d75a4222203332e9d48bab7989dd61c7e14b68e8cdb3a1a15ece4dad3845a",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:58:23+09:00"
+      },
+      {
+        "solver_name": "d2869c7dc62af06d827259a3d97a8c4e82c353a5077072474dc99e534dd0306b",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T12:04:00+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:08:56+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T12:44:49+09:00"
+      },
+      {
+        "solver_name": "948d75a4222203332e9d48bab7989dd61c7e14b68e8cdb3a1a15ece4dad3845a",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:52:59+09:00"
+      },
+      {
+        "solver_name": "fcbb4903166a7dadaf8bb85acab56a4908a8b7aa2dab13332bdfc08761c04b97",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:38:39+09:00"
+      },
+      {
+        "solver_name": "948d75a4222203332e9d48bab7989dd61c7e14b68e8cdb3a1a15ece4dad3845a",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T13:40:05+09:00"
+      },
+      {
+        "solver_name": "d2869c7dc62af06d827259a3d97a8c4e82c353a5077072474dc99e534dd0306b",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:54:49+09:00"
+      },
+      {
+        "solver_name": "948d75a4222203332e9d48bab7989dd61c7e14b68e8cdb3a1a15ece4dad3845a",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:56:51+09:00"
+      },
+      {
+        "solver_name": "948d75a4222203332e9d48bab7989dd61c7e14b68e8cdb3a1a15ece4dad3845a",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T14:25:47+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "541ac43130a34232e50b4a24d54869e48285f40bdf3f88bd26e648eced8890b0",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:24:35+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:23:39+09:00"
+      },
+      {
+        "solver_name": "4e5539ed222a6f8361105aa87c26dde5892afd064f943475fa25d1d00f16a047",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T11:24:26+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:38:14+09:00"
+      },
+      {
+        "solver_name": "541ac43130a34232e50b4a24d54869e48285f40bdf3f88bd26e648eced8890b0",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T13:37:32+09:00"
+      },
+      {
+        "solver_name": "541ac43130a34232e50b4a24d54869e48285f40bdf3f88bd26e648eced8890b0",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:41:27+09:00"
+      },
+      {
+        "solver_name": "180bd5dc9a8eb041b0f64694cf643502e073086509a33ff4f96ce44badb7835a",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T14:18:23+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T14:19:52+09:00"
+      },
+      {
+        "solver_name": "180bd5dc9a8eb041b0f64694cf643502e073086509a33ff4f96ce44badb7835a",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:20:00+09:00"
+      },
+      {
+        "solver_name": "541ac43130a34232e50b4a24d54869e48285f40bdf3f88bd26e648eced8890b0",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T14:21:40+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:23:12+09:00"
+      },
+      {
+        "solver_name": "180bd5dc9a8eb041b0f64694cf643502e073086509a33ff4f96ce44badb7835a",
+        "challenge_name": "동래구",
+        "solved_at_kst": "2026-08-08T14:28:29+09:00"
+      },
+      {
+        "solver_name": "180bd5dc9a8eb041b0f64694cf643502e073086509a33ff4f96ce44badb7835a",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T14:30:49+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T14:38:20+09:00"
+      },
+      {
+        "solver_name": "180bd5dc9a8eb041b0f64694cf643502e073086509a33ff4f96ce44badb7835a",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T14:42:56+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T15:02:22+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T15:15:05+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T15:47:00+09:00"
+      },
+      {
+        "solver_name": "ff5a6238ec078d7c163669a9ba863187da9c6f33b705d9decf05fc6c5abed460",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T15:47:22+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "e1ec86c7211236dcdee0e7edde9e8cab55b98c0aa056e8a7ef63a2605953c162",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:27:33+09:00"
+      },
+      {
+        "solver_name": "e1ec86c7211236dcdee0e7edde9e8cab55b98c0aa056e8a7ef63a2605953c162",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:49:41+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:41:13+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:14:09+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:29:02+09:00"
+      },
+      {
+        "solver_name": "e1ec86c7211236dcdee0e7edde9e8cab55b98c0aa056e8a7ef63a2605953c162",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:37:24+09:00"
+      },
+      {
+        "solver_name": "c6087bfc6f06428522789caf3735e2f6e8e5ebac014ab49b1b8cebe576a1979d",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T12:47:58+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:53:52+09:00"
+      },
+      {
+        "solver_name": "c6087bfc6f06428522789caf3735e2f6e8e5ebac014ab49b1b8cebe576a1979d",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T12:54:34+09:00"
+      },
+      {
+        "solver_name": "8209434a9cedcbe7f62f0cfa5d476dd0a53d51e54f117e31e6243b2a633aab1f",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:56:25+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T13:28:14+09:00"
+      },
+      {
+        "solver_name": "8209434a9cedcbe7f62f0cfa5d476dd0a53d51e54f117e31e6243b2a633aab1f",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:45:32+09:00"
+      },
+      {
+        "solver_name": "8209434a9cedcbe7f62f0cfa5d476dd0a53d51e54f117e31e6243b2a633aab1f",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T13:52:33+09:00"
+      },
+      {
+        "solver_name": "e1ec86c7211236dcdee0e7edde9e8cab55b98c0aa056e8a7ef63a2605953c162",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:54:34+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:56:22+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T14:22:13+09:00"
+      },
+      {
+        "solver_name": "aa1b4f7514160e6d48bf878dfa47abd8bb4873a5db2c52b6e1675fc88e1071a3",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T15:02:05+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:27:37+09:00"
+      },
+      {
+        "solver_name": "23746a28eb2a0da04aeb05818a8b633337dc763b7c186bb4c380df20cc88ef0f",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T10:43:12+09:00"
+      },
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:49:16+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:59:25+09:00"
+      },
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:31:07+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:46:56+09:00"
+      },
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:51:37+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T12:58:52+09:00"
+      },
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:03:15+09:00"
+      },
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T13:05:55+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T13:16:34+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T13:20:58+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:37:12+09:00"
+      },
+      {
+        "solver_name": "23746a28eb2a0da04aeb05818a8b633337dc763b7c186bb4c380df20cc88ef0f",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T13:41:53+09:00"
+      },
+      {
+        "solver_name": "80d1ee4d0dde9e1a70e0d8ffbbb742e3ae5def3269f70ca9834ad521ec0eaf53",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T14:19:16+09:00"
+      },
+      {
+        "solver_name": "1afaf6ec4d872fb063cb1d40aef67d3bd6c0f7facbe53f24f34fb440cbe908b8",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T14:46:52+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:16:20+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T11:38:03+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T11:39:26+09:00"
+      },
+      {
+        "solver_name": "791b67e31335e96cbd24c40bad2e50e03983a8f75b8507ca53941736b44f7f10",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:51:26+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:01:15+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:13:59+09:00"
+      },
+      {
+        "solver_name": "4d2f9deddec4f660cf89be54d61ea8fe5b743f888cfbc321bf34dd95ea8eacfd",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T12:23:54+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:32:37+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:40:28+09:00"
+      },
+      {
+        "solver_name": "4d2f9deddec4f660cf89be54d61ea8fe5b743f888cfbc321bf34dd95ea8eacfd",
+        "challenge_name": "사직동",
+        "solved_at_kst": "2026-08-08T12:54:36+09:00"
+      },
+      {
+        "solver_name": "329a4d7a38dbbfc5ece40dc7a6f884a1b1249df1e81ebb910a2987507f72700b",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T13:06:49+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T13:26:51+09:00"
+      },
+      {
+        "solver_name": "4d2f9deddec4f660cf89be54d61ea8fe5b743f888cfbc321bf34dd95ea8eacfd",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:39:02+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "거제동",
+        "solved_at_kst": "2026-08-08T13:40:36+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T15:12:25+09:00"
+      },
+      {
+        "solver_name": "dc47c6239f17500f724596a18c5955b649df81468b5a8fa816fa5aa143e8a8f6",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T16:13:25+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "9e7217fffc0c4673ccb043daf8e17a43129a6d9eac22dcc6c1144b50e09c0f91",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:17:19+09:00"
+      },
+      {
+        "solver_name": "9e7217fffc0c4673ccb043daf8e17a43129a6d9eac22dcc6c1144b50e09c0f91",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T10:38:21+09:00"
+      },
+      {
+        "solver_name": "8db9326601a28fca3863fb433877c5df6ed8829ad08c2825de66e57bb415fe6d",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T11:04:12+09:00"
+      },
+      {
+        "solver_name": "9e7217fffc0c4673ccb043daf8e17a43129a6d9eac22dcc6c1144b50e09c0f91",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:11:20+09:00"
+      },
+      {
+        "solver_name": "1ef481719c38662b7325c148489f93068e54d43496fdb7adc3d547c2eb1c374e",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:26:50+09:00"
+      },
+      {
+        "solver_name": "9e7217fffc0c4673ccb043daf8e17a43129a6d9eac22dcc6c1144b50e09c0f91",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T11:27:47+09:00"
+      },
+      {
+        "solver_name": "8db9326601a28fca3863fb433877c5df6ed8829ad08c2825de66e57bb415fe6d",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T12:01:57+09:00"
+      },
+      {
+        "solver_name": "36f78840678d8a0c81a33d553675718271cfc419c63db86e6a80bd19414b5e0d",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T12:03:04+09:00"
+      },
+      {
+        "solver_name": "8db9326601a28fca3863fb433877c5df6ed8829ad08c2825de66e57bb415fe6d",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:44:09+09:00"
+      },
+      {
+        "solver_name": "9e7217fffc0c4673ccb043daf8e17a43129a6d9eac22dcc6c1144b50e09c0f91",
+        "challenge_name": "금정구",
+        "solved_at_kst": "2026-08-08T12:51:02+09:00"
+      },
+      {
+        "solver_name": "9e7217fffc0c4673ccb043daf8e17a43129a6d9eac22dcc6c1144b50e09c0f91",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T12:52:38+09:00"
+      },
+      {
+        "solver_name": "36f78840678d8a0c81a33d553675718271cfc419c63db86e6a80bd19414b5e0d",
+        "challenge_name": "명륜동",
+        "solved_at_kst": "2026-08-08T12:59:00+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "5387dcd2f8df474ae50771681636eaebb53aefa4e9df14aa564f522065584316",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:23:36+09:00"
+      },
+      {
+        "solver_name": "b56ce695dd57f3bf98b7a2b74e8036652053c7ed6c558d36ab62d80840fcb63d",
+        "challenge_name": "민락동",
+        "solved_at_kst": "2026-08-08T11:24:00+09:00"
+      },
+      {
+        "solver_name": "84a1bab4374a59b1efcbff4c787a9aa82af9e154c6b2da7f495132ac21a0d237",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T11:39:36+09:00"
+      },
+      {
+        "solver_name": "77437204894a9cc54e78e3756e8fc087567b619d77a9814c1dd5d3c1e05806da",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:20:00+09:00"
+      },
+      {
+        "solver_name": "84a1bab4374a59b1efcbff4c787a9aa82af9e154c6b2da7f495132ac21a0d237",
+        "challenge_name": "우동",
+        "solved_at_kst": "2026-08-08T12:39:58+09:00"
+      },
+      {
+        "solver_name": "77437204894a9cc54e78e3756e8fc087567b619d77a9814c1dd5d3c1e05806da",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T12:41:59+09:00"
+      },
+      {
+        "solver_name": "77437204894a9cc54e78e3756e8fc087567b619d77a9814c1dd5d3c1e05806da",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T13:01:49+09:00"
+      },
+      {
+        "solver_name": "5387dcd2f8df474ae50771681636eaebb53aefa4e9df14aa564f522065584316",
+        "challenge_name": "일광읍",
+        "solved_at_kst": "2026-08-08T13:04:36+09:00"
+      },
+      {
+        "solver_name": "84a1bab4374a59b1efcbff4c787a9aa82af9e154c6b2da7f495132ac21a0d237",
+        "challenge_name": "다대포",
+        "solved_at_kst": "2026-08-08T13:14:54+09:00"
+      },
+      {
+        "solver_name": "77437204894a9cc54e78e3756e8fc087567b619d77a9814c1dd5d3c1e05806da",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T13:36:49+09:00"
+      },
+      {
+        "solver_name": "5387dcd2f8df474ae50771681636eaebb53aefa4e9df14aa564f522065584316",
+        "challenge_name": "안락동",
+        "solved_at_kst": "2026-08-08T13:51:07+09:00"
+      },
+      {
+        "solver_name": "77437204894a9cc54e78e3756e8fc087567b619d77a9814c1dd5d3c1e05806da",
+        "challenge_name": "송정동",
+        "solved_at_kst": "2026-08-08T13:52:24+09:00"
+      },
+      {
+        "solver_name": "77437204894a9cc54e78e3756e8fc087567b619d77a9814c1dd5d3c1e05806da",
+        "challenge_name": "낙민동",
+        "solved_at_kst": "2026-08-08T14:39:53+09:00"
+      },
+      {
+        "solver_name": "84a1bab4374a59b1efcbff4c787a9aa82af9e154c6b2da7f495132ac21a0d237",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T15:11:39+09:00"
+      }
+    ]
+  },
+  {
+    "solves": [
+      {
+        "solver_name": "ed0fa41191c2ae4f62e8575dc8260b56a4239816727100f13257111a6a9a64c3",
+        "challenge_name": "영도구",
+        "solved_at_kst": "2026-08-08T10:19:54+09:00"
+      },
+      {
+        "solver_name": "d0887adaecf0ae5a423588e25ca916db26fef1d5d8485452d5409f8c1bc01271",
+        "challenge_name": "수영구",
+        "solved_at_kst": "2026-08-08T10:53:15+09:00"
+      },
+      {
+        "solver_name": "fdbd29e982a61917b35bae5e578ca514884fdf709c7dc307eb6cb2fa48d2f6c4",
+        "challenge_name": "온천동",
+        "solved_at_kst": "2026-08-08T12:41:46+09:00"
+      },
+      {
+        "solver_name": "d0887adaecf0ae5a423588e25ca916db26fef1d5d8485452d5409f8c1bc01271",
+        "challenge_name": "장전동",
+        "solved_at_kst": "2026-08-08T12:49:00+09:00"
+      },
+      {
+        "solver_name": "d0887adaecf0ae5a423588e25ca916db26fef1d5d8485452d5409f8c1bc01271",
+        "challenge_name": "정관읍",
+        "solved_at_kst": "2026-08-08T13:34:01+09:00"
+      },
+      {
+        "solver_name": "d0887adaecf0ae5a423588e25ca916db26fef1d5d8485452d5409f8c1bc01271",
+        "challenge_name": "좌동",
+        "solved_at_kst": "2026-08-08T16:14:50+09:00"
+      },
+      {
+        "solver_name": "d0887adaecf0ae5a423588e25ca916db26fef1d5d8485452d5409f8c1bc01271",
+        "challenge_name": "하단동",
+        "solved_at_kst": "2026-08-08T16:17:09+09:00"
+      },
+      {
+        "solver_name": "d0887adaecf0ae5a423588e25ca916db26fef1d5d8485452d5409f8c1bc01271",
+        "challenge_name": "광안리",
+        "solved_at_kst": "2026-08-08T16:17:27+09:00"
+      }
+    ]
+  }
+]

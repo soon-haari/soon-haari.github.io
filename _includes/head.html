@@ -15,6 +15,12 @@
   {%-feed_meta-%}
   {% include mathjax.html %}
 
+  {%-if page.translations-%}
+    <link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}" />
+    <link rel="alternate" hreflang="ko" href="{{ page.translations.ko | absolute_url }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ page.translations.en | absolute_url }}" />
+  {%-endif-%}
+
   <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | relative_url }}" />
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}" />
 </head>

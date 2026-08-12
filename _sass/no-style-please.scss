@@ -52,6 +52,140 @@ body {
 
 .post-meta { text-align: right; }
 
+.post-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.language-switcher {
+  display: flex;
+  gap: 0.5rem;
+
+  a { text-decoration: underline; }
+}
+
+.hacksium-filter {
+  border: thin solid;
+  margin: 1.5rem 0;
+  padding: 1rem;
+}
+
+.hacksium-filter-thresholds {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  label,
+  label > span:first-child {
+    display: block;
+  }
+
+  label > span:first-child {
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  input {
+    box-sizing: border-box;
+    margin-top: 0.25rem;
+    width: 5rem;
+  }
+}
+
+.hacksium-filter-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.hacksium-filter .hacksium-filter-actions button {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  outline: 0;
+  padding: 0;
+
+  &:focus,
+  &:focus-visible {
+    box-shadow: none;
+    outline: 0;
+  }
+}
+
+.hacksium-filter input,
+.hacksium-filter button {
+  background: transparent;
+  border: thin solid;
+  color: inherit;
+  font: inherit;
+  padding: 0.2rem 0.35rem;
+}
+
+.hacksium-filter button {
+  color: #0000ee;
+  cursor: pointer;
+  text-decoration: underline;
+
+  &:disabled { cursor: wait; }
+}
+
+.hacksium-filter-status {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+.hacksium-filter-output {
+  border: thin solid;
+  box-sizing: border-box;
+  font-family: 'Menlo', 'Source Code Pro', monospace;
+  font-size: 12px;
+  height: 18rem;
+  margin: 0.75rem 0 0;
+  max-height: 45vh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  padding: 0.75rem;
+
+  h3 {
+    font-size: 1rem;
+    margin: 1rem 0 0.5rem;
+  }
+
+  p,
+  ul,
+  blockquote { margin: 0.5rem 0; }
+
+  blockquote { padding: 0.5rem; }
+
+  hr {
+    border: 0;
+    border-top: thin solid;
+    margin: 0.75rem 0;
+
+    &:before,
+    &:after { content: none; }
+  }
+
+  code { overflow-wrap: anywhere; }
+
+  .hacksium-hash {
+    border: 0;
+    cursor: copy;
+    padding: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .hacksium-filter-thresholds { grid-template-columns: 1fr; }
+}
+
 h2, h3, h4, h5, h6 { margin-top: 3rem; }
 
 hr { margin: 2rem 0; }

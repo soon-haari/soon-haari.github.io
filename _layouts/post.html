@@ -2,11 +2,14 @@
 layout: default
 ---
 
-{%-include back_link.html-%}
+<div class="post-toolbar">
+  {%-include back_link.html-%}
+  {%-include language_switcher.html-%}
+</div>
 
 <article>
   <p class="post-meta">
-    <font size="2em">soon_haari</font>
+    <font size="2em">soon-haari</font>
     <time datetime="{{ page.date }}">{{ page.date | date: site.theme_config.date_format }}</time>
   </p>
   
@@ -14,4 +17,3 @@ layout: default
 
   {{ content }}
 </article>
-

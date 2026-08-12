@@ -1,0 +1,28 @@
+<section
+  class="hacksium-filter"
+  data-hacksium-filter
+  data-source="{{ '/files/hacksium/filter/top50_solve_logs.json' | relative_url }}"
+>
+  <form class="hacksium-filter-form">
+    <div class="hacksium-filter-thresholds">
+      <label>
+        <span>A · 2 consecutive solves</span>
+        <span><input type="number" name="a" value="10" min="0.01" step="any" required> min</span>
+      </label>
+      <label>
+        <span>B · 1 solve</span>
+        <span><input type="number" name="b" value="2" min="0.01" step="any" required> min</span>
+      </label>
+      <label>
+        <span>C · 2 independent solves</span>
+        <span><input type="number" name="c" value="4" min="0.01" step="any" required> min</span>
+      </label>
+    </div>
+    <div class="hacksium-filter-actions">
+      <button type="submit" disabled>run</button>
+    </div>
+  </form>
+  <p class="hacksium-filter-status" data-filter-status role="status" hidden></p>
+  <div class="hacksium-filter-output" data-filter-output aria-label="Detector output" tabindex="0" hidden></div>
+  <noscript>JavaScript is required to run this detector.</noscript>
+</section>
