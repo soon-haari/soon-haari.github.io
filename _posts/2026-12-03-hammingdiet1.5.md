@@ -45,7 +45,7 @@ I'll propose
 - 50$ (or 70,000KRW) for each undiscovered sub-1600000 candidate
 - 200$ (or 300,000KRW) for new best
 
-Clarification, you can also get multiple prizes by setting best scores twice, which is 600$, but all submission has to be distinct, which means shifting the same construction doesn't count
+Clarification, you can also get multiple prizes by setting best scores twice, which is 400$, but all submission has to be distinct, which means shifting the same construction doesn't count
 > Not only the MT-style big twist only, the 624 mini-twist also counts. Your agent will probably understand if you don't. 
 
 Here's a [checker](https://gist.github.com/soon-haari/cbc6463a0a979306e6871bb5ca3b6e63) so you can check before emailing me for submission. I will update the post & the checker when there's a valid submission and will also share on twitter.
