@@ -11,6 +11,13 @@
     {%- endif -%}
   </title>
 
+  {%-if page.redirect_to-%}
+    <meta http-equiv="refresh" content="0; url={{ page.redirect_to | escape }}" />
+    <script>
+      window.location.replace({{ page.redirect_to | jsonify }});
+    </script>
+  {%-endif-%}
+
   {%-seo title=false-%}
   {%-feed_meta-%}
   {% include mathjax.html %}
